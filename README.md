@@ -34,6 +34,10 @@ En la página pública, los cambios de acceso se guardan solo en el navegador de
 - `?p=nombre` al final del enlace distingue a quién se lo enviaste.
 - `?p=prueba` deja la visita fuera del dashboard.
 
+## Publicación
+
+GitHub Pages publica la rama `main` desde la raíz. Cada cambio en `main` actualiza la página en unos minutos.
+
 ## Probarlo en tu equipo
 
 ```
